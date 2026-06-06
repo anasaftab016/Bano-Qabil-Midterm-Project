@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Testimonials — Zero To Fit</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet"><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<div id="navbar-mount"></div>
+<section class="page-header"><div class="container"><h1>Success <span class="text-grad">Stories</span></h1></div></section>
+<section><div class="container"><div class="row g-4">
+${[
+  ['Lost 18kg in 5 months. ZTF changed my life.','Jason P.','Lost 18kg',12],
+  ['Gained real muscle without a gym membership.','Linda S.','+6kg muscle',47],
+  ['AI plans are way better than any coach I tried.','Marcus T.','Toned & Strong',33],
+  ['Beautiful app. Workouts are addictive.','Emma R.','4-month streak',20],
+  ['From couch to first 10K in 12 weeks.','Daniel K.','Ran 10K',8],
+  ['Energy through the roof. Best decision ever.','Priya M.','Lost 9kg',44],
+  ['The yoga flows are pure gold.','Kenji O.','Flexible & Calm',16],
+  ['Admin team responds within minutes.','Carla B.','Pro Member',24],
+  ['Lost the dad bod. Wife noticed.','Greg H.','Lost 11kg',55]
+].map(t=>`<div class="col-md-6 col-lg-4" data-aos="fade-up"><div class="testimonial-card">
+<div class="stars">★★★★★</div><p class="text-soft mb-0">${t[0]}</p>
+<div class="testimonial-user"><img src="https://i.pravatar.cc/100?img=${t[3]}"><div><strong>${t[1]}</strong><br><small class="text-grad">${t[2]}</small></div></div></div></div>`).join('')}
+</div></div></section>
+<div id="footer-mount"></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="js/auth.js"></script><script src="js/app.js"></script>
+</body></html>

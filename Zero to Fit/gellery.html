@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gallery — Zero To Fit</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head>
+<body>
+<div id="navbar-mount"></div>
+<section class="page-header"><div class="container"><h1>Transformations <span class="text-grad">Gallery</span></h1><p class="text-soft">Real results from our community.</p></div></section>
+<section><div class="container"><div class="gallery-grid">
+${[
+'1517836357463-d25dfeac3438','1534438327276-14e5300c3a48','1571019613454-1cb2f99b2d8b','1517963879433-6ad2b056d712',
+'1599058917212-d750089bc07e','1574680096145-d05b474e2155','1581009146145-b5ef050c2e1e','1583454110551-21f2fa2afe61',
+'1594381898411-846e7d193883','1552674605-db6ffd4facb5','1434608519344-49d77a699e1d','1545205597-3d9d02c29597',
+'1593810451137-5dc55105dace','1598971639058-a4575d9d4baf','1534258936925-c58bed479fcb'
+].map((id,i)=>`<img src="https://images.unsplash.com/photo-${id}?w=600" loading="lazy" alt="Gallery ${i+1}">`).join('')}
+</div></div></section>
+<div id="footer-mount"></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/auth.js"></script><script src="js/app.js"></script>
+</body></html>

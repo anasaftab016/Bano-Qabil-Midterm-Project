@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pricing — Zero To Fit</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet"><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<div id="navbar-mount"></div>
+<!-- PRICING HEADER -->
+<section class="page-header">
+  <div class="container text-center">
+
+    <h1>
+      Simple <span class="text-grad">Pricing</span>
+    </h1>
+
+    <p class="text-soft mt-3">
+      Pick a plan. Cancel anytime.
+    </p>
+
+  </div>
+</section>
+
+<!-- PRICING SECTION -->
+<section class="pricing-section">
+  <div class="container">
+
+    <!-- TOGGLE -->
+    <div class="toggle-pricing mb-5">
+
+      <span class="text-soft">
+        Monthly
+      </span>
+
+      <div
+        class="toggle-switch"
+        id="priceToggle"
+        onclick="togglePrice()"
+      >
+        <div class="toggle-circle"></div>
+      </div>
+
+      <span class="text-soft">
+        Yearly
+        <small class="text-grad ms-1">
+          Save 20%
+        </small>
+      </span>
+
+    </div>
+
+    <!-- PRICING CARDS -->
+    <div class="row g-4 justify-content-center">
+
+      <!-- BASIC -->
+      <div class="col-md-6 col-lg-4" data-aos="fade-up">
+
+        <div class="price-card h-100">
+
+          <h4>Basic</h4>
+
+          <div class="price mb-4">
+
+            <span
+              class="amt"
+              data-m="9"
+              data-y="86"
+            >
+              $9
+            </span>
+
+            <small>/mo</small>
+
+          </div>
+
+          <ul class="price-features">
+
+            <li>
+              <i class="bi bi-check-circle-fill"></i>
+              Access to 30 workouts
+            </li>
+
+            <li>
+              <i class="bi bi-check-circle-fill"></i>
+              BMI Calculator
+            </li>
+
+            <li>
+              <i class="bi bi-check-circle-fill"></i>
+              Community Access
+            </li>
+
+            <li>
+              <i class="bi bi-check-circle-fill"></i>
+              Mobile Responsive
+            </li>
+
+          </ul>
+
+          <a href="signup.html" class="btn-ghost w-100">
+            Get Started
+          </a>
+
+        </div>
+      </div>
+
+      <!-- PRO -->
+      <div
+        class="col-md-6 col-lg-4"
+        data-aos="fade-up"
+        data-aos-delay="150"
+      >
+
+        <div class="price-card featured h-100">
+
+          <div class="popular-badge">
+            Most Popular
+          </div>
+
+          <h4>Pro</h4>
+
+          <div class="price mb-4">
+
+            <span
+              class="amt"
+              data-m="19"
+              data-y="182"
+            >
+              $19
+            </span>
+
+            <small>/mo</small>
+
+          </div>
+
+          <ul class="price-features">
+
+            <li>
+              <i class="bi bi-check-circle-fill"></i>
+              Everything in Basic
+            </li>
+
+            <li>
+              <i class="bi bi-check-circle-fill"></i>
+              AI Coach Access
+            </li>
+
+            <li>
+              <i class="bi bi-check-circle-fill"></i>
+              All 120+ Workouts
+            </li>
+
+            <li>
+              <i class="bi bi-check-circle-fill"></i>
+              Personalized Plans
+            </li>
+
+            <li>
+              <i class="bi bi-check-circle-fill"></i>
+              Progress Dashboard
+            </li>
+
+          </ul>
+
+          <a href="signup.html" class="btn-neon w-100">
+            Upgrade To Pro
+          </a>
+
+        </div>
+      </div>
+
+      <!-- ELITE -->
+      <div
+        class="col-md-6 col-lg-4"
+        data-aos="fade-up"
+        data-aos-delay="300"
+      >
+
+        <div class="price-card h-100">
+
+          <h4>Elite</h4>
+
+          <div class="price mb-4">
+
+            <span
+              class="amt"
+              data-m="39"
+              data-y="374"
+            >
+              $39
+            </span>
+
+            <small>/mo</small>
+
+          </div>
+
+          <ul class="price-features">
+
+            <li>
+              <i class="bi bi-check-circle-fill"></i>
+              Everything in Pro
+            </li>
+
+            <li>
+              <i class="bi bi-check-circle-fill"></i>
+              1-on-1 Trainer Calls
+            </li>
+
+            <li>
+              <i class="bi bi-check-circle-fill"></i>
+              Custom Meal Plans
+            </li>
+
+            <li>
+              <i class="bi bi-check-circle-fill"></i>
+              Priority Support
+            </li>
+
+            <li>
+              <i class="bi bi-check-circle-fill"></i>
+              Early Access Features
+            </li>
+
+          </ul>
+
+          <a href="signup.html" class="btn-ghost w-100">
+            Go Elite
+          </a>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PRICING SCRIPT -->
+<script>
+let yearly = false;
+
+function togglePrice(){
+
+  yearly = !yearly;
+
+  const toggle =
+    document.getElementById('priceToggle');
+
+  toggle.classList.toggle('active', yearly);
+
+  document.querySelectorAll('.amt')
+  .forEach(price => {
+
+    price.textContent =
+      '$' +
+      (yearly
+        ? price.dataset.y
+        : price.dataset.m);
+
+  });
+
+  document.querySelectorAll('.price small')
+  .forEach(label => {
+
+    label.textContent =
+      yearly ? '/yr' : '/mo';
+
+  });
+
+}
+
+AOS.init({
+  duration:1000,
+  once:true
+});
+</script>
+<div id="footer-mount"></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="js/auth.js"></script><script src="js/app.js"></script>
+<script>
+let yearly=false;
+function togglePrice(){ yearly=!yearly; document.getElementById('priceToggle').classList.toggle('active',yearly);
+document.querySelectorAll('.amt').forEach(a=>a.textContent = '$'+(yearly?a.dataset.y:a.dataset.m));
+document.querySelectorAll('.price small').forEach(s=>s.textContent=yearly?'/yr':'/mo'); }
+</script>
+</body></html>

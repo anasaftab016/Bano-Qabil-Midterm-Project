@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zero To Fit — Transform Your Body From Zero To Fit</title>
+<meta name="description" content="AI-powered fitness platform with personalized workouts, expert trainers and training plans for weight loss, muscle gain, HIIT, yoga and more.">
+<meta property="og:title" content="Zero To Fit — Premium AI Fitness Platform">
+<meta property="og:description" content="Transform your body with AI workouts, plans and expert coaches.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;600;700;800&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="navbar-mount"></div>
+<!-- HERO -->
+<section class="hero">
+  <div class="container hero-content">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6" data-aos="fade-right">
+        <span class="badge-diff mb-3">AI-Powered Fitness</span>
+        <h1>Transform Your Body From <span class="text-grad">Zero To Fit</span></h1>
+        <p class="lead">Personalized AI workouts, expert trainers and proven training plans for weight loss, muscle gain and unstoppable energy — built for every fitness level.</p>
+        <div class="d-flex flex-wrap gap-3">
+          <a href="workouts.html" class="btn-neon">Start Training</a>
+          <a href="signup.html" class="btn-ghost">Join Now</a>
+        </div>
+        <div class="row mt-5 g-3">
+          <div class="col-4"><div class="counter" data-target="50000" data-suffix="+"></div><div class="counter-label">Active Users</div></div>
+          <div class="col-4"><div class="counter" data-target="120" data-suffix="+"></div><div class="counter-label">Workouts</div></div>
+          <div class="col-4"><div class="counter" data-target="98" data-suffix="%"></div><div class="counter-label">Success Rate</div></div>
+        </div>
+      </div>
+      <div class="col-lg-6 text-center hero-image" data-aos="fade-left">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=900" alt="Fitness Hero" class="img-fluid" style="max-height:560px;border-radius:30px">
+      </div>
+    </div>
+  </div>
+</section>
+<!-- FEATURED WORKOUTS -->
+<section class="bg-soft">
+  <div class="container">
+    <h2 class="section-title" data-aos="fade-up">Featured <span class="text-grad">Workouts</span></h2>
+    <p class="section-sub" data-aos="fade-up">Hand-picked routines for every goal — train smart, see results faster.</p>
+    <div class="row g-4" id="featuredWorkouts"></div>
+    <div class="text-center mt-5"><a href="workouts.html" class="btn-ghost">View All Workouts</a></div>
+  </div>
+</section>
+<!-- CATEGORIES -->
+<!-- CATEGORIES -->
+<section class="category-section py-5">
+  <div class="container">
+
+    <div class="text-center mb-5">
+      <h2 class="section-title">
+        Train By <span class="text-grad">Category</span>
+      </h2>
+
+      <p class="section-sub">
+        Choose your perfect training style and start your transformation journey.
+      </p>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-6 col-md-3" data-aos="zoom-in">
+        <a href="workouts.html?cat=Weight%20Loss" class="category-card">
+          <i class="bi bi-fire"></i>
+          <h5>Weight Loss</h5>
+          <p>Burn fat and boost stamina.</p>
+        </a>
+      </div>
+
+      <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="100">
+        <a href="workouts.html?cat=Muscle%20Gain" class="category-card">
+          <i class="bi bi-lightning-charge"></i>
+          <h5>Muscle Gain</h5>
+          <p>Build lean muscle faster.</p>
+        </a>
+      </div>
+
+      <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="200">
+        <a href="workouts.html?cat=HIIT" class="category-card">
+          <i class="bi bi-activity"></i>
+          <h5>HIIT</h5>
+          <p>High intensity fat-burning workouts.</p>
+        </a>
+      </div>
+
+      <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="300">
+        <a href="workouts.html?cat=Yoga" class="category-card">
+          <i class="bi bi-heart-pulse"></i>
+          <h5>Yoga</h5>
+          <p>Flexibility, recovery and peace.</p>
+        </a>
+      </div>
+
+      <div class="col-6 col-md-3" data-aos="zoom-in">
+        <a href="workouts.html?cat=Cardio" class="category-card">
+          <i class="bi bi-heart"></i>
+          <h5>Cardio</h5>
+          <p>Improve endurance and heart health.</p>
+        </a>
+      </div>
+
+      <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="100">
+        <a href="workouts.html?cat=Home%20Workout" class="category-card">
+          <i class="bi bi-house-door"></i>
+          <h5>Home Workout</h5>
+          <p>Train anywhere anytime.</p>
+        </a>
+      </div>
+
+      <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="200">
+        <a href="workouts.html?cat=Strength%20Training" class="category-card">
+          <i class="bi bi-shield-check"></i>
+          <h5>Strength</h5>
+          <p>Increase power and performance.</p>
+        </a>
+      </div>
+
+      <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="300">
+        <a href="workouts.html?cat=Beginner%20Plans" class="category-card">
+          <i class="bi bi-stars"></i>
+          <h5>Beginner Plans</h5>
+          <p>Perfect start for newcomers.</p>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- BMI -->
+<section class="bg-soft">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-6" data-aos="fade-right">
+        <h2 class="section-title text-start">Free <span class="text-grad">BMI Calculator</span></h2>
+        <p class="text-soft">Discover your body mass index in seconds and get personalized fitness recommendations from our AI engine.</p>
+        <ul class="text-soft" style="line-height:2">
+          <li><i class="bi bi-check-circle text-success me-2"></i>Instant results</li>
+          <li><i class="bi bi-check-circle text-success me-2"></i>Health category & advice</li>
+          <li><i class="bi bi-check-circle text-success me-2"></i>Linked to your dashboard</li>
+        </ul>
+      </div>
+      <div class="col-lg-6" data-aos="fade-left">
+        <div class="bmi-box">
+          <h4 class="mb-4">Calculate Your BMI</h4>
+          <div class="mb-3"><label class="form-label">Height (cm)</label><input id="bmiHeight" type="number" class="form-control" placeholder="175"></div>
+          <div class="mb-3"><label class="form-label">Weight (kg)</label><input id="bmiWeight" type="number" class="form-control" placeholder="70"></div>
+          <button class="btn-neon w-100" onclick="calcBMI()">Calculate Now</button>
+          <div id="bmiResult" class="bmi-result mt-3"><p class="text-soft mb-0">Your result will appear here.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- AI BANNER -->
+<section>
+  <div class="container">
+    <div class="ai-banner" data-aos="zoom-in">
+      <div class="row align-items-center">
+        <div class="col-lg-7">
+          <span class="badge-diff mb-2"><i class="bi bi-robot me-1"></i>AI Coach</span>
+          <h2 class="text-grad">Your Personal AI Fitness Coach</h2>
+          <p class="text-soft mb-4">Get instant workout plans, diet advice and motivation 24/7 powered by next-gen AI tailored to your goals.</p>
+          <a href="ai-assistant.html" class="btn-neon">Ask AI Coach</a>
+        </div>
+        <div class="col-lg-5 text-center mt-4 mt-lg-0">
+          <div class="card-glass p-3 text-start" style="max-width:380px;margin:auto">
+            <div class="msg bot">Hi! What's your fitness goal today? 💪</div>
+            <div class="msg user">Lose 5kg in 2 months</div>
+            <div class="msg bot">Perfect! I'll build a HIIT + diet plan...</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- TRAINERS -->
+<!-- TRAINERS -->
+<section class="bg-soft py-5">
+  <div class="container">
+
+    <div class="text-center mb-5">
+      <h2 class="section-title">
+        Meet Our <span class="text-grad">Trainers</span>
+      </h2>
+
+      <p class="section-sub">
+        Certified experts dedicated to your transformation journey.
+      </p>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-md-6 col-lg-3" data-aos="fade-up">
+        <div class="trainer-card">
+          <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=500" alt="Alex Stone">
+          <div class="trainer-info">
+            <h5>Alex Stone</h5>
+            <p>Strength Coach</p>
+            <span>10+ Years Experience</span>
+
+            <div class="social-icons mt-3">
+              <a href="#"><i class="bi bi-instagram"></i></a>
+              <a href="#"><i class="bi bi-twitter"></i></a>
+              <a href="#"><i class="bi bi-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+        <div class="trainer-card">
+          <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?w=500" alt="Mia Carter">
+          <div class="trainer-info">
+            <h5>Mia Carter</h5>
+            <p>HIIT Specialist</p>
+            <span>8 Years Experience</span>
+
+            <div class="social-icons mt-3">
+              <a href="#"><i class="bi bi-instagram"></i></a>
+              <a href="#"><i class="bi bi-facebook"></i></a>
+              <a href="#"><i class="bi bi-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+        <div class="trainer-card">
+          <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=500" alt="Ryan Lopez">
+          <div class="trainer-info">
+            <h5>Ryan Lopez</h5>
+            <p>Yoga Expert</p>
+            <span>12 Years Experience</span>
+
+            <div class="social-icons mt-3">
+              <a href="#"><i class="bi bi-instagram"></i></a>
+              <a href="#"><i class="bi bi-twitter"></i></a>
+              <a href="#"><i class="bi bi-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+        <div class="trainer-card">
+          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=500" alt="Sara Kim">
+          <div class="trainer-info">
+            <h5>Sara Kim</h5>
+            <p>Nutrition Coach</p>
+            <span>7 Years Experience</span>
+
+            <div class="social-icons mt-3">
+              <a href="#"><i class="bi bi-instagram"></i></a>
+              <a href="#"><i class="bi bi-twitter"></i></a>
+              <a href="#"><i class="bi bi-tiktok"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- TESTIMONIALS -->
+<!-- TESTIMONIALS -->
+<section class="py-5">
+  <div class="container">
+
+    <div class="text-center mb-5">
+      <h2 class="section-title">
+        Success <span class="text-grad">Stories</span>
+      </h2>
+
+      <p class="section-sub">
+        Thousands of people transformed their lives with Zero To Fit.
+      </p>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-md-4" data-aos="fade-up">
+        <div class="testimonial-card">
+          <div class="stars mb-3">★★★★★</div>
+
+          <p class="text-soft">
+            “Lost 18kg in just 5 months. The AI plans completely changed my lifestyle.”
+          </p>
+
+          <div class="testimonial-user">
+            <img src="https://i.pravatar.cc/100?img=12">
+            <div>
+              <strong>Jason P.</strong>
+              <small>Lost 18kg</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="testimonial-card">
+          <div class="stars mb-3">★★★★★</div>
+
+          <p class="text-soft">
+            “The workouts are addictive and the trainers keep me motivated every day.”
+          </p>
+
+          <div class="testimonial-user">
+            <img src="https://i.pravatar.cc/100?img=47">
+            <div>
+              <strong>Linda S.</strong>
+              <small>Gained 6kg Muscle</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="testimonial-card">
+          <div class="stars mb-3">★★★★★</div>
+
+          <p class="text-soft">
+            “From complete beginner to running my first 10K. Incredible experience!”
+          </p>
+
+          <div class="testimonial-user">
+            <img src="https://i.pravatar.cc/100?img=33">
+            <div>
+              <strong>Marcus T.</strong>
+              <small>First 10K Completed</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+      <button class="carousel-control-prev" data-bs-target="#testCarousel" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span></button>
+      <button class="carousel-control-next" data-bs-target="#testCarousel" data-bs-slide="next"><span class="carousel-control-next-icon"></span></button>
+    </div>
+  </div>
+</section>
+<div id="footer-mount"></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/workouts.js"></script>
+<script src="js/bmi.js"></script>
+<script src="js/app.js"></script>
+<script>renderWorkouts('#featuredWorkouts','All',6);</script>
+</body>
+</html>
